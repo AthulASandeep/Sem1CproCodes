@@ -20,7 +20,7 @@ int main(){
             l++;
             r--;
         }
-        else {f++;r--;}
+        else {f++;r--;} //test commit
     }
     printf("%lld\n",f);
 }
